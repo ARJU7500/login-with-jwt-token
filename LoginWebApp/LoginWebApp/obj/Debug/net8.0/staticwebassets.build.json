@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "KgikeV6S8MfM6rjdjh9Y4CTLLafOJDrgVt7OdPm8TkY=",
+  "Source": "LoginWebApp",
+  "BasePath": "_content/LoginWebApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

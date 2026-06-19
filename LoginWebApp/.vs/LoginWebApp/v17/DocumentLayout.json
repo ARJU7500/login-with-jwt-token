@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\iservices\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\iservices\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\genericresponses\\responseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\genericresponses\\responseresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\iservices\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\iservices\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\entites\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\entites\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\entites\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\entites\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|d:\\full stack application core\u002Bangular\u002Bsql\\login\\loginwebapp\\loginwebapp\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592824A5-5507-482E-BD21-15BB0BE4BC4A}|LoginWebApp\\LoginWebApp.csproj|solutionrelative:loginwebapp\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResponseResult.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\GenericResponses\\ResponseResult.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\GenericResponses\\ResponseResult.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\GenericResponses\\ResponseResult.cs",
+              "RelativeToolTip": "LoginWebApp\\GenericResponses\\ResponseResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:36:09.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LoginWebApp\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T20:44:43.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Program.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Program.cs",
+              "RelativeToolTip": "LoginWebApp\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T12:41:30.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\IServices\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\IServices\\IEmployeeService.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\IServices\\IEmployeeService.cs",
+              "RelativeToolTip": "LoginWebApp\\IServices\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T12:38:12.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Entites\\Employee.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Entites\\Employee.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Entites\\Employee.cs",
+              "RelativeToolTip": "LoginWebApp\\Entites\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:26:12.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "LoginWebApp\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T12:37:34.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Services\\AuthService.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Services\\AuthService.cs",
+              "RelativeToolTip": "LoginWebApp\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T20:01:52.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\IServices\\IAuthService.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\IServices\\IAuthService.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\IServices\\IAuthService.cs",
+              "RelativeToolTip": "LoginWebApp\\IServices\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T20:25:36.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\TokenDto.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Dtos\\TokenDto.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\TokenDto.cs",
+              "RelativeToolTip": "LoginWebApp\\Dtos\\TokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T20:20:21.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "LoginWebApp\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T12:35:29.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LoginWebApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T07:57:12.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "LoginWebApp\\appsettings.json",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\appsettings.json",
+              "RelativeToolTip": "LoginWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-03T19:43:47.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Dtos\\UserDto.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "LoginWebApp\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T08:02:21.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Entites\\User.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Entites\\User.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Entites\\User.cs",
+              "RelativeToolTip": "LoginWebApp\\Entites\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T13:26:21.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "LoginWebApp\\Dtos\\EmployeeDto.cs",
+              "ToolTip": "D:\\full stack Application core\u002Bangular\u002Bsql\\login\\LoginWebApp\\LoginWebApp\\Dtos\\EmployeeDto.cs",
+              "RelativeToolTip": "LoginWebApp\\Dtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T12:36:14.636Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
